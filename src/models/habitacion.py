@@ -8,5 +8,5 @@ class habitacion:
         self.activa = True
         self.calendario = calendario()
 
-    def disponible(self, inicio, fin):
-        return self.calendario.disponible(inicio, fin)
+    def disponible(self, fecha_entrada, fecha_salida):
+        return self.calendario.disponible(fecha_entrada, fecha_salida)
